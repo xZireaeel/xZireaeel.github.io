@@ -20,7 +20,7 @@ nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto;w
 nav b{margin-right:auto;font-weight:700;flex:none}
 nav a{flex:none;color:var(--muted);text-decoration:none;font-size:14px}
 nav a:hover,nav a:focus-visible{color:var(--ink)}
-header{padding:72px 0 40px}
+header.wrap{padding-top:64px;padding-bottom:44px}
 h1{font-size:clamp(36px,6vw,56px);line-height:1.05;margin:0 0 10px;letter-spacing:-.02em}
 .role{font-size:clamp(17px,2.2vw,21px);color:#5aa9ff;font-weight:600;margin:0 0 20px}
 .lead{max-width:760px;color:var(--muted);font-size:17px;margin:0}
@@ -49,24 +49,42 @@ aside p:last-child{margin:0}
 .int b{display:block;margin-bottom:4px}
 .int span{color:var(--muted);font-size:15px}
 footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--dim);font-size:14px}
-@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}header{padding-top:48px}}
+.hero{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:36px;align-items:start}
+.card{margin:6px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 22px}
+.card div{padding:12px 0;border-bottom:1px solid var(--line)}
+.card div:last-child{border-bottom:0}
+.card dt{font-size:13px;color:var(--dim);font-weight:600;margin-bottom:2px}
+.card dd{margin:0;font-size:15px;color:#c6d3e6;overflow-wrap:anywhere}
+.card a{color:#5aa9ff}
+@media(max-width:800px){.cols,.hero{grid-template-columns:minmax(0,1fr)}header.wrap{padding-top:40px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Ceyhun Yılmaz</b><a href="#flow-production">FLOW Production</a><a href="#flow-management">Flow Management</a><a href="#canias-web-panel">Canias Web Panel</a><a href="#ilgi-alanlari">İlgi alanları ve hobiler</a></div></nav>
+<nav><div class="wrap"><b>Ceyhun Yılmaz</b><a href="#hakkimda">Hakkımda</a><a href="#flow-production">FLOW Production</a><a href="#flow-management">Flow Management</a><a href="#canias-web-panel">Canias Web Panel</a><a href="#ilgi-alanlari">İlgi alanları ve hobiler</a></div></nav>
 
-<header class="wrap">
-  <h1>Ceyhun Yılmaz</h1>
-  <p class="role">Bilgi İşlem Sorumlusu · Canias ERP / TROIA Geliştirici</p>
-  <p class="lead">5 yıldır otomotiv yan sanayinde bilgi teknolojileri altyapısını ve Canias ERP sistemini yönetiyorum. ERP'yi üretim sahasıyla birleştiren entegrasyonlar, firmaya özel raporlama araçları ve kendi SaaS ürünlerimi geliştiriyorum.</p>
-  <ul class="chips">
-    <li>Canias ERP</li><li>TROIA</li><li>Node.js</li><li>Express</li><li>MSSQL</li><li>MariaDB</li><li>OPC UA</li><li>REST / SOAP</li><li>Docker</li><li>Ağ altyapısı</li><li>Sistem yönetimi</li>
-  </ul>
+<header class="wrap" id="hakkimda">
+  <div class="hero">
+    <div>
+      <h1>Ceyhun Yılmaz</h1>
+      <p class="role">Bilgi İşlem Sorumlusu · Canias ERP / TROIA Geliştirici</p>
+      <p class="lead">5 yıldır Cilas Kauçuk'ta bilgi teknolojileri altyapısından ve Canias ERP sisteminden sorumluyum. Cilas, otomotiv sektörüne titreşim önleyici parçalar üreten bir firma. Sunucu, ağ ve güvenliğin yanında Canias'ta TROIA ile firmaya özel geliştirmeler yapıyorum. ERP'yi üretim sahasıyla birleştiren entegrasyonlar, raporlama araçları ve kendi SaaS ürünlerimi geliştiriyorum.</p>
+      <ul class="chips">
+        <li>Canias ERP</li><li>TROIA</li><li>Node.js</li><li>Express</li><li>MSSQL</li><li>MariaDB</li><li>OPC UA</li><li>REST / SOAP</li><li>Docker</li><li>Ağ altyapısı</li><li>Sistem yönetimi</li>
+      </ul>
+    </div>
+    <dl class="card">
+      <div><dt>Yaş</dt><dd>26</dd></div>
+      <div><dt>Şu an</dt><dd>Cilas Kauçuk · Bilgi İşlem Sorumlusu</dd></div>
+      <div><dt>Eğitim</dt><dd>Zonguldak Bülent Ecevit Üniversitesi, Bilgisayar Programcılığı (2020)</dd></div>
+      <div><dt>Diller</dt><dd>İngilizce (iyi) · Almanca (başlangıç)</dd></div>
+      <div><dt>E-posta</dt><dd><a href="mailto:ceyhun14cey@gmail.com">ceyhun14cey@gmail.com</a></dd></div>
+    </dl>
+  </div>
 </header>
 
 <section class="p c-mes" id="flow-production"><div class="wrap">
   <div class="ph"><h2>FLOW <span>Production</span></h2><span class="tag">MES · Proje yönetimi + Canias entegrasyonu</span></div>
-  <p class="sub">Üretim sahasındaki makine verisini toplayan ve Canias ERP ile çift yönlü çalışan üretim yönetim sistemi. Bir vulkanizasyon bölümünde mevcut sistemin yerine devreye alınıyor.</p>
+  <p class="sub">Üretim sahasındaki makine verisini toplayan ve Canias ERP ile çift yönlü çalışan üretim yönetim sistemi. Cilas Kauçuk'un vulkanizasyon bölümünde mevcut sistemin yerine devreye alınıyor.</p>
   <a class="shot" href="img/flow-production.jpg"><img src="img/flow-production.jpg" alt="FLOW Production: fabrika izleme, operatör terminali, üretim panosu ve duruş analizi ekranları" width="2400" height="1887"></a>
   <div class="cols">
     <ul class="f">
